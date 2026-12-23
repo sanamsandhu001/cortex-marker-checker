@@ -65,7 +65,8 @@ cortex-marker-checker/
 ```
 
 ## Required Packages
-```pkgs <- c("shiny", "dplyr", "readr", "DT", "ggplot2")
+```r
+pkgs <- c("shiny", "dplyr", "readr", "DT", "ggplot2")
 install.packages(setdiff(pkgs, rownames(installed.packages())))
 
 ```
