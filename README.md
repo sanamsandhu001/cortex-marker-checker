@@ -32,18 +32,6 @@ Most existing cell-type tools are either sprawling multi-tissue databases with n
 
 ---
 
-## Comparison with Related Tools
-
-| Tool / Resource | Scope | How This App Differs |
-| :--- | :--- | :--- |
-| **CellMarker 3.0** | 3,190+ cell types across 482 tissues | Strictly focused on harmonized adult human cortex with `^MT-|^RPL|^RPS` noise removed. |
-| **WebCSEA** | Broad multi-tissue enrichment | Exposes exact `n_sources_agree / max_possible_sources` ratios and live `Stringent` vs. `Lenient` sensitivity toggling. |
-| **HPA Brain / Allen Brain Map / CELLxGENE** | Single-gene / single-atlas browsers | Tests an entire pasted gene list across 4 independent references simultaneously via Fisher's exact test. |
-| **BRETIGEA** (R package) | Bulk deconvolution & pooled neuron markers | Wraps BRETIGEA with `mathys_2019`, `hpa_brain_sn`, and `allen_mtg` in a no-code UI that splits excitatory and inhibitory neurons. |
-| **MAGMA / EWCE** | Command-line GWAS/SNP enrichment | Lightweight HGNC gene-list input with zero SNP-to-gene preprocessing. |
-
----
-
 ## Repository Structure
 
 ```text
