@@ -60,14 +60,17 @@ cortex-marker-checker/
 │   ├── 03_prepare_hpa.R
 │   ├── 04_prepare_allen_mtg.R
 │   └── 05_build_master_table.R    # Combines sources, strips MT-/RPL/RPS, adds max_possible_sources
-└── README.md```
+└── README.md
 
----
+```
 
 ## Required Packages
 ```pkgs <- c("shiny", "dplyr", "readr", "DT", "ggplot2")
-install.packages(setdiff(pkgs, rownames(installed.packages())))```
+install.packages(setdiff(pkgs, rownames(installed.packages())))
+
+```
  
 ## License 
 Released under the MIT License (see LICENSE)
 
+## Live app: https://connect.posit.cloud/sanamsandhu001/content/01a2a200-7968-7b77-cde8-f794174c9375
